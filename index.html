@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cherveny Festivus Party · Sign-Up Sheets</title>
+<meta property="og:title" content="Cherveny Festivus Party · Sign-Up Sheets">
+<meta property="og:description" content="Feats of Strength. Airing of Gratitude. Mead-Speed-Suck. Claim your spot.">
+<meta property="og:image" content="poster.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@1,700&family=Playfair+Display:wght@500;700;900&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="banner">
+  <h1><span class="red">Cherveny</span><span class="green">Festivus Party</span></h1>
+  <p class="tag">Strength · Friendship · Feats of Airing · Good Mead</p>
+</header>
+
+<main>
+  <p class="intro">Claim your spot below. Tap a sheet, add your name, and the list updates for everyone.</p>
+
+  <section class="sheet" data-cat="Feats of Strength">
+    <div class="num">1</div>
+    <div class="body">
+      <h2>Feats of Strength</h2>
+      <p>Pin the host, lift the heavy thing, arm-wrestle a poodle. Declare your feat and await your challenger.</p>
+      <ul class="list" aria-live="polite"><li class="muted">Loading…</li></ul>
+      <button class="btn" data-signup>Sign me up</button>
+    </div>
+  </section>
+
+  <section class="sheet" data-cat="Airing of Gratitude">
+    <div class="num">2</div>
+    <div class="body">
+      <h2>Airing of Gratitude</h2>
+      <p>The kinder cousin of the Airing of Grievances. Come prepared to thank someone in the room.</p>
+      <ul class="list" aria-live="polite"><li class="muted">Loading…</li></ul>
+      <button class="btn" data-signup>Sign me up</button>
+    </div>
+  </section>
+
+  <section class="sheet" data-cat="Mead-Speed-Suck Team Event">
+    <div class="num">3</div>
+    <div class="body">
+      <h2>Mead-Speed-Suck Team Event</h2>
+      <p>Pick a team and drink with honor. Teams: Honey Badgers, Pole Position, The Meadlings, Reps &amp; Sips, Skål Squad, Burly &amp; the Beasts, Pretzel Vikings, Cardio? Never, The Cherveny Crew, Mead &amp; Mischief.</p>
+      <ul class="list" aria-live="polite"><li class="muted">Loading…</li></ul>
+      <button class="btn" data-signup>Sign me up</button>
+    </div>
+  </section>
+</main>
+
+<footer>A stronger, kinder, happier Festivus.</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <h3 id="modal-title"></h3>
+    <iframe id="frame" title="Sign-up form"></iframe>
+    <p class="fallback"><a id="newtab" target="_blank" rel="noopener">Form not loading? Open it in a new tab.</a></p>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
