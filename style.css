@@ -36,3 +36,6 @@ footer{text-align:center;color:#f6ecd2;font-style:italic;padding:12px 0 36px;tex
 .fallback{margin:8px 0 0;font-size:.85rem;text-align:center}
 .fallback a{color:var(--red)}
 @media(max-width:480px){.sheet{padding:12px}.num{width:36px;height:36px;font-size:1.2rem}}
+.art{margin:0 0 .7rem;border:3px solid #8b6b3d;border-radius:4px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,.35);background:#2a1a10}
+.art[hidden]{display:none}
+.art img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover}

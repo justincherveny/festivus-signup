@@ -84,4 +84,18 @@
       });
   }
   loadList();
+
+  // Optional card artwork: drop images/<data-img>.(jpg|jpeg|png|webp) and it appears automatically.
+  document.querySelectorAll(".sheet[data-img]").forEach(sheet => {
+    const box = sheet.querySelector(".art");
+    const exts = ["jpg", "jpeg", "png", "webp"];
+    (function tryNext(i) {
+      if (i >= exts.length) return;
+      const img = new Image();
+      img.alt = "";
+      img.onload = () => { box.appendChild(img); box.hidden = false; };
+      img.onerror = () => tryNext(i + 1);
+      img.src = "images/" + sheet.dataset.img + "." + exts[i];
+    })(0);
+  });
 })();
