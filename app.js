@@ -93,7 +93,7 @@
       if (i >= exts.length) return;
       const img = new Image();
       img.alt = "";
-      img.onload = () => { box.appendChild(img); box.hidden = false; };
+      img.onload = () => { if (img.naturalHeight > img.naturalWidth) box.classList.add("portrait"); box.appendChild(img); box.hidden = false; };
       img.onerror = () => tryNext(i + 1);
       img.src = "images/" + sheet.dataset.img + "." + exts[i];
     })(0);
